@@ -1,0 +1,6 @@
+[user]
+	name = Stefan Cohen
+	email = azhfieldeladeloriwell@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
